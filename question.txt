@@ -1,0 +1,1 @@
+create a cbt base test supplying questions in html, css and js with options use a radio button to supply the options when you click the submit button the system should give you an alert that you passed or failed anything below 60% does not deserve a pass mark 
